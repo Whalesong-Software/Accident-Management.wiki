@@ -1,0 +1,21 @@
+> Here are the items we need to store and track for the accidents
+- Accident report
+- Description of what happened
+- date of accident 
+- Damage estimate
+- Actual repair cost
+- Insurance claim number
+- Insurance company
+- Info on the person who hit us
+- various contacts with the insurance company
+- Possible demand letter to send to the parties
+- Vehicle
+- Renter
+- Case closed vs open
+- Notes section
+- Towing fees
+- Impound fees
+- Storage fees
+- Loss of revenue starting on day of loss - if the rental was standard/rideshare daily rate X current number of days 
+- Pictures of our vehicle and other vehicle
+- Items we need to do to move the case along
