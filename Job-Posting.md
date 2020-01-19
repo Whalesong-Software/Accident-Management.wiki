@@ -8,8 +8,9 @@ My name is Christian and I'll be the product owner, manager, and occasional deve
 - Express
 - Mongo
 - Docker
-- Functinal Programming
+- Functional Programming
 - ES6
 - JAM Stack
+- Jest
 
 I look forward to working with you!
